@@ -1,23 +1,17 @@
-# 🚀 Portfólio Pessoal - Juan Carlos Oliveira Cunha
+# Portfólio de Juan Carlos Oliveira da Cunha
 
-Este é o repositório do meu portfólio pessoal, onde apresento minha trajetória acadêmica, profissional e minhas habilidades técnicas.
+Site pessoal com experiência, projetos, competências e currículo.
 
-## 👤 Sobre Mim
-Sou graduando em **Análise e Desenvolvimento de Sistemas (ADS)** pela **FAESA**. Atualmente, atuo como Estagiário de Infraestrutura na **Secretaria de Economia e Planejamento (SEP/ES)**, com foco em transição de carreira para o desenvolvimento de software.
+## Sobre
+Analista e desenvolvedor de sistemas formado pela FAESA (Análise e Desenvolvimento de Sistemas, noturno). Estagiário de TI na SEP-ES, atuando em desenvolvimento com foco em QA.
 
-## 🛠️ Tecnologias Utilizadas
-* **Frontend:** HTML5, CSS3, JavaScript e Angular
-* **Backend:** Java e Python
-* **Banco de Dados:** SQL e MongoDB
+## Tecnologias do site
+HTML e CSS puros, sem dependências. Fontes pelo Google Fonts (Bricolage Grotesque e Source Sans 3).
 
-## 🌐 Link do Projeto
-Você pode visualizar o portfólio online através do GitHub Pages:
-[Link para o seu portfólio aqui]
+## Estrutura
+- `index.html`: página única
+- `img/`: foto de perfil, imagem de capa e ícone
+- `pdfs/`: currículo em PDF
 
-## 🎓 Formação
-* Tecnologia em Análise e Desenvolvimento de Sistemas - FAESA (Cursando)
-* Ciência da Computação - FAESA
-* Inglês - CNA (Nível Fly 1)
-
----
-*Desenvolvido por Juan Carlos Oliveira Cunha*
+## Como atualizar o currículo
+Substitua o arquivo em `pdfs/` mantendo o nome `Curriculo_Juan_Carlos_Oliveira_da_Cunha.pdf`, ou ajuste o link em `index.html`.
